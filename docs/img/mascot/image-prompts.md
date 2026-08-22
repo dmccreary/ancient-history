@@ -10,13 +10,13 @@ Each prompt below is **fully self-contained** — you can paste any single one i
 After saving, run the padding-trimmer on each file (AI generators typically leave large transparent borders that make the mascot look too small at 90px display size):
 
 ```bash
-python ~/Documents/ws/claude-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/neutral.png
-python ~/Documents/ws/claude-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/welcome.png
-python ~/Documents/ws/claude-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/thinking.png
-python ~/Documents/ws/claude-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/tip.png
-python ~/Documents/ws/claude-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/warning.png
-python ~/Documents/ws/claude-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/encouraging.png
-python ~/Documents/ws/claude-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/celebration.png
+python ~/Documents/ws/ibook-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/neutral.png
+python ~/Documents/ws/ibook-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/welcome.png
+python ~/Documents/ws/ibook-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/thinking.png
+python ~/Documents/ws/ibook-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/tip.png
+python ~/Documents/ws/ibook-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/warning.png
+python ~/Documents/ws/ibook-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/encouraging.png
+python ~/Documents/ws/ibook-skills/src/image-utils/trim-padding-from-image.py docs/img/mascot/celebration.png
 ```
 
 ## Character reference (for human reviewers, not for the prompt)
