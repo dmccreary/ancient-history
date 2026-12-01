@@ -50,6 +50,10 @@ nav:
 
 theme:
   name: material
+  variant: classic   # tells Zensical to render the Material-for-MkDocs look;
+                      # mkdocs-material itself ignores this unknown key.
+  custom_dir: overrides   # holds main.html: per-page og:image/twitter:image
+                           # tags, since Zensical has no equivalent to hooks:
   # Brown/amber palette evokes parchment, archaeology, and scholarly antiquity.
   # Swap to indigo/amber for a more academic feel, or deep purple for "ancient".
   palette:
@@ -93,8 +97,19 @@ plugins:
   #       - "**image-prompt*.md"
   #       - "**/TODO.md"
 
-# hooks:
-#   - plugins/social_override.py
+# MkDocs-only guard that warns anyone who runs `mkdocs serve` instead of
+# `zensical serve`; Zensical never loads `hooks:` entries, and this hook is a
+# no-op during `build` so `mkdocs build --strict` still passes clean.
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
+# Scratch/working files that should never ship in the built site. Globs are
+# substring-match on purpose (not prefix-anchored) so new one-off scratch
+# files (e.g. "mascot-image-prompts.md") are still caught.
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
 
 markdown_extensions:
   - md_in_html
@@ -116,10 +131,6 @@ extra_javascript:
   - js/extra.js
   - js/mathjax-config.js
   - https://unpkg.com/mathjax@3/es5/tex-chtml.js
-
-watch:
-  - docs
-  - mkdocs.yml
 
 copyright: Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
 

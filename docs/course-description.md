@@ -1,5 +1,5 @@
 ---
-title: Course Description for Ancient History: Origins to 1200 CE
+title: "Course Description for Ancient History: Origins to 1200 CE"
 description: A detailed course description for Ancient History (Origins to 1200 CE) including overview, topics covered, and learning objectives in the format of the 2001 Bloom Taxonomy, organized by the UCLA Big Era framework (Eras 1–5) with Environment/Other Humans/Ideas theme axes and AHA Tuning competencies.
 quality_score: 100
 ---
